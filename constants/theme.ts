@@ -8,20 +8,38 @@ import { Platform } from 'react-native';
 const tintColorLight = '#0a7ea4';
 const tintColorDark = '#fff';
 
+/**
+ * Color tokens used across the app. Keep existing keys for compatibility and
+ * add `primary`, `secondary`, `card`, and `muted` as requested.
+ */
 export const Colors = {
   light: {
+    // core
     text: '#11181C',
-    background: '#fff',
+    background: '#ffffff',
+    card: '#f8f9fa',
+    // brand
     tint: tintColorLight,
+    primary: tintColorLight,
+    secondary: '#6b7280',
+    // UI
     icon: '#687076',
+    muted: '#9aa0a6',
     tabIconDefault: '#687076',
     tabIconSelected: tintColorLight,
   },
   dark: {
+    // core
     text: '#ECEDEE',
     background: '#151718',
+    card: '#0f1112',
+    // brand
     tint: tintColorDark,
+    primary: tintColorDark,
+    secondary: '#9ba1a6',
+    // UI
     icon: '#9BA1A6',
+    muted: '#6e7274',
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
   },
